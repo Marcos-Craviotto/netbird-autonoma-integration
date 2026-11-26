@@ -6,6 +6,12 @@ I built it while working as a Forward Deployed Engineer at Autonoma AI. It's wri
 
 **→ [The whole diff: 8 commits, 14 files](https://github.com/netbirdio/netbird/compare/main...Marcos-Craviotto:netbird-autonoma-integration:autonoma-test-data-endpoint)** · the code lives in [`management/server/http/handlers/autonoma`](management/server/http/handlers/autonoma)
 
+### Demo
+
+Autonoma's test flow running on a PR:
+
+https://github.com/user-attachments/assets/a148a844-973c-456a-a607-efc26e804a16
+
 ### Why this exists
 
 A bit of context on NetBird first: it connects your machines over WireGuard® tunnels into a private network, and a central management service decides who can reach what (peers, groups, access policies, DNS, routes). All of that together is what a test *scenario* has to set up.
