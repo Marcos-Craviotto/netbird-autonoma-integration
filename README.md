@@ -4,7 +4,7 @@ Hey! This is a fork of [NetBird](https://github.com/netbirdio/netbird) (an open-
 
 I built it while working as a Forward Deployed Engineer at Autonoma AI. It's written in Go on top of the [Autonoma Test Planner SDK](https://github.com/Autonoma-AI/sdk). I sent it upstream as a PR, but it didn't get merged (fair enough, it's pretty specific), so it lives here.
 
-**→ [The whole diff: 8 commits, 14 files](https://github.com/netbirdio/netbird/compare/main...Marcos-Craviotto:netbird-autonoma-integration:autonoma-test-data-endpoint)** · the code lives in [`management/server/http/handlers/autonoma`](management/server/http/handlers/autonoma)
+**→ [See the whole diff](https://github.com/netbirdio/netbird/compare/main...Marcos-Craviotto:netbird-autonoma-integration:autonoma-test-data-endpoint)** · the code lives in [`management/server/http/handlers/autonoma`](management/server/http/handlers/autonoma)
 
 ### Demo
 
