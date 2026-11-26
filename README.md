@@ -30,6 +30,8 @@ So instead: one endpoint that does the whole thing.
 - **Teardown deletes the account and everything hanging off it**, including stuff a test created mid-run. The few tables without a GORM association get scoped, idempotent deletes.
 - **A preview image**: a multi-stage Dockerfile plus an entrypoint that writes `config.yaml` when the container starts, because a preview's URL doesn't exist until deploy time.
 
+**Hardening after review.** A review pass caught a few real holes, and I fixed them. The body was read before the signature check with no size cap, so now it's a 413 instead of unbounded memory. Teardown wasn't scoped: the shared secret alone was enough to delete *any* account, and now it only touches accounts created in the same run. I also added validation the factories were taking on trust, since seeding goes around the REST handlers' checks.
+
 ### Does it work?
 
 Yep. I ran it against a real server: a scenario with ten models seeds and then tears down back to zero rows. The unit tests run with:
